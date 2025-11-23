@@ -1,0 +1,18 @@
+
+server.port=8082
+spring.datasource.url=${DB_URL} 
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
+
+management.endpoints.web.exposure.include=*
+
+spring.application.name=employee-service
+server.context-path=/employee
+
+#database urls
+
+#spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.MySQL8Dialect
+spring.jpa.generate-ddl=true
+spring.jpa.hibernate.ddl-auto=update

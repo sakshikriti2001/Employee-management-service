@@ -1,0 +1,9 @@
+sonar.projectKey=projectKey_update_here
+sonar.projectName=projectName_update_here
+sonar.projectVersion=projectVersion_update_here
+sonar.javascript.lcov.reportPaths=reports/coverage/lcov.info
+sonar.exclusions=**/test/**,**/reports/**
+sonar.sources=.
+sonar.sourceEncoding=UTF-8
+sonar.skipPackageDesign=true
+sonar.skipDesign=true
